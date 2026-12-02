@@ -1,0 +1,4 @@
+interface:
+  display_name: "新規プロジェクト初期設定"
+  short_description: "pnpm 化、依存 cooldown、Docker 化、CI 検証を一括で設定"
+  default_prompt: "Use $new-project-setup to set up this new project with pnpm, 7-day dependency cooldowns, Docker, and CI."

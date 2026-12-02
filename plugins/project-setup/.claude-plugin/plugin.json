@@ -1,0 +1,16 @@
+{
+  "name": "project-setup",
+  "description": "Set up new projects with pnpm, 7-day dependency cooldowns, Docker, Renovate, and CI.",
+  "author": {
+    "name": "yutoigarashi-stack"
+  },
+  "homepage": "https://github.com/yutoigarashi-stack/agent-skills",
+  "repository": "https://github.com/yutoigarashi-stack/agent-skills",
+  "keywords": [
+    "pnpm",
+    "cargo",
+    "renovate",
+    "docker",
+    "supply-chain"
+  ]
+}

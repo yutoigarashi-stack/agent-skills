@@ -1,0 +1,35 @@
+{
+  "name": "project-setup",
+  "version": "0.1.0",
+  "description": "Set up new projects with pnpm, 7-day dependency cooldowns, Docker, Renovate, and CI.",
+  "author": {
+    "name": "yutoigarashi-stack",
+    "url": "https://github.com/yutoigarashi-stack"
+  },
+  "homepage": "https://github.com/yutoigarashi-stack/agent-skills",
+  "repository": "https://github.com/yutoigarashi-stack/agent-skills",
+  "keywords": [
+    "pnpm",
+    "cargo",
+    "renovate",
+    "docker",
+    "supply-chain"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Project Setup",
+    "shortDescription": "Bootstrap new projects with safe dependency defaults.",
+    "longDescription": "Migrate to pnpm, add 7-day release-age cooldowns for pnpm, Cargo, and Renovate, containerize with Docker and Compose, and verify everything in CI on a private repository.",
+    "developerName": "yutoigarashi-stack",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/yutoigarashi-stack/agent-skills",
+    "defaultPrompt": [
+      "Set up this new project with pnpm, dependency cooldowns, and Docker.",
+      "Add a 7-day cooldown to pnpm, Cargo, and Renovate."
+    ]
+  }
+}
