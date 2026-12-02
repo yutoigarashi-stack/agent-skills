@@ -33,6 +33,21 @@
         "stash",
         "pull"
       ]
+    },
+    {
+      "name": "project-setup",
+      "source": "./plugins/project-setup",
+      "description": "Set up new projects with pnpm, 7-day dependency cooldowns, Docker, Renovate, and CI.",
+      "author": {
+        "name": "yutoigarashi-stack"
+      },
+      "category": "Developer Tools",
+      "tags": [
+        "pnpm",
+        "cargo",
+        "renovate",
+        "docker"
+      ]
     }
   ]
 }
